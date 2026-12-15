@@ -1,0 +1,25 @@
+name: building_2011
+seed: 2011
+floor_plan:
+  width: 384
+  height: 257
+  num_floors: 4
+  min_room_size: 37
+  max_room_size: 50
+  building_shape: composite
+  shape_ratio: 0.30013553914087404
+  composite_coverage: 0.8313691318871217
+  composite_style: architectural
+ahu:
+  num_ahus: 5
+simulation:
+  start_timestamp: 2023-07-10 06:00
+  num_days_in_episode: 30
+  occupants_per_zone: 1
+materials:
+  exterior_cv_conductivity: 0.445
+  exterior_cv_density: 354.9541
+  interior_mass_cv_density: 19.9005
+  interior_wall_cv_conductivity: 0.5537
+  interior_wall_cv_density: 128.1383
+  exterior_cv_heat_capacity: 918.4112

@@ -1,0 +1,25 @@
+name: building_2021
+seed: 2021
+floor_plan:
+  width: 425
+  height: 239
+  num_floors: 4
+  min_room_size: 47
+  max_room_size: 60
+  building_shape: composite
+  shape_ratio: 0.3096798800338021
+  composite_coverage: 0.7770041183153714
+  composite_style: architectural
+ahu:
+  num_ahus: 6
+simulation:
+  start_timestamp: 2023-07-10 06:00
+  num_days_in_episode: 30
+  occupants_per_zone: 2
+materials:
+  exterior_cv_conductivity: 0.4784
+  exterior_cv_density: 404.9645
+  interior_mass_cv_density: 14.8844
+  interior_wall_cv_conductivity: 0.4677
+  interior_wall_cv_density: 311.3041
+  exterior_cv_heat_capacity: 983.3788

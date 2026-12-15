@@ -1,0 +1,25 @@
+name: building_5020
+seed: 5020
+floor_plan:
+  width: 630
+  height: 450
+  num_floors: 4
+  min_room_size: 48
+  max_room_size: 64
+  building_shape: composite
+  shape_ratio: 0.3150295844040318
+  composite_coverage: 0.7647910443384782
+  composite_style: architectural
+ahu:
+  num_ahus: 3
+simulation:
+  start_timestamp: 2023-07-10 06:00
+  num_days_in_episode: 30
+  occupants_per_zone: 1
+materials:
+  exterior_cv_conductivity: 0.3169
+  exterior_cv_density: 1428.9756
+  interior_mass_cv_density: 25.6305
+  interior_wall_cv_conductivity: 0.4776
+  interior_wall_cv_density: 668.2312
+  exterior_cv_heat_capacity: 892.5133

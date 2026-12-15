@@ -1,0 +1,16 @@
+\begin{tabular}{l@{\hspace{0.6em}}p{4.3cm}rrrrrr}
+\toprule
+ & & \multicolumn{2}{c}{Kaggle public} & \multicolumn{2}{c}{Train, 1 week} & \multicolumn{2}{c}{TUNE, 1 week} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+Version & Change & Score & vs v2 & Score & vs v2 & Score & vs v2 \\
+\midrule
+v2 & base controller (Section~\ref{sec:method}) & 0.01650 &  & 0.01310 &  & 0.02415 &  \\
+v3a & v2 + stable zone loops & 0.01505 & $-$8.8\% & 0.01005 & $-$23.3\% & 0.02421 & $+$0.3\% \\
+v3b & v2 + cooling aim 0.15 & 0.01446 & $-$12.4\% & 0.01085 & $-$17.2\% & 0.02313 & $-$4.2\% \\
+v3c & v2 + hot-water supply & 0.01616 & $-$2.1\% & 0.01285 & $-$1.9\% & 0.02396 & $-$0.8\% \\
+v4 & v3a + v3b + heating aim, per-zone pre-heat, short-zone guard, days off & 0.01303 & $-$21.0\% & 0.00878 & $-$33.0\% & 0.02305 & $-$4.5\% \\
+v4c & v4 + v3c & 0.01256 & $-$23.9\% & 0.00849 & $-$35.2\% & 0.02289 & $-$5.2\% \\
+v5 & v4c + deeper empty-building setback, heating and cooling & 0.01242 & $-$24.7\% & 0.00820 & $-$37.4\% & 0.02289 & $-$5.2\% \\
+\textbf{v5a} & v4c + deeper empty-building setback, heating only & \textbf{0.01239} & $-$24.9\% & 0.00827 & $-$36.9\% & 0.02293 & $-$5.0\% \\
+\bottomrule
+\end{tabular}

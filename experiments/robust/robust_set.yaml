@@ -1,0 +1,179 @@
+# ROBUSTNESS SET -- stress test across sizes and unused weather. NEVER TUNE ON THIS.
+# Built by experiments/make_validation_set.py: new buildings with a
+# footprint: mixed; weather strips: unused.
+seeds:
+- 5000
+- 5001
+- 5002
+- 5003
+- 5004
+- 5005
+- 5006
+- 5007
+- 5008
+- 5009
+- 5010
+- 5011
+- 5012
+- 5013
+- 5015
+- 5016
+- 5018
+- 5019
+- 5020
+- 5022
+- 5023
+- 5025
+- 5026
+- 5027
+- 5029
+- 5031
+- 5032
+- 5033
+- 5034
+- 5035
+footprint:
+  small:
+    width:
+    - 238
+    - 318
+    height:
+    - 150
+    - 188
+  train:
+    width:
+    - 318
+    - 430
+    height:
+    - 188
+    - 301
+  default:
+    width:
+    - 400
+    - 700
+    height:
+    - 300
+    - 500
+  xl:
+    width:
+    - 700
+    - 804
+    height:
+    - 500
+    - 575
+strips:
+  fairbanks:
+  - fairbanks_3
+  - fairbanks_6
+  denver:
+  - denver_1
+  - denver_4
+  atlanta:
+  - atlanta_4
+  - atlanta_7
+  phoenix:
+  - phoenix_2
+  - phoenix_7
+  singapore:
+  - singapore_2
+  - singapore_5
+  minneapolis:
+  - minneapolis_1
+  - minneapolis_2
+  - minneapolis_3
+  - minneapolis_4
+  - minneapolis_5
+  - minneapolis_6
+  - minneapolis_7
+  - minneapolis_8
+scenarios:
+- building: building_5000
+  weather: fairbanks_3
+  tier: small
+- building: building_5001
+  weather: denver_1
+  tier: small
+- building: building_5002
+  weather: atlanta_4
+  tier: small
+- building: building_5003
+  weather: phoenix_2
+  tier: small
+- building: building_5004
+  weather: singapore_2
+  tier: train
+- building: building_5005
+  weather: minneapolis_1
+  tier: train
+- building: building_5006
+  weather: fairbanks_6
+  tier: train
+- building: building_5007
+  weather: denver_4
+  tier: train
+- building: building_5008
+  weather: atlanta_7
+  tier: train
+- building: building_5009
+  weather: phoenix_7
+  tier: train
+- building: building_5010
+  weather: singapore_5
+  tier: train
+- building: building_5011
+  weather: minneapolis_2
+  tier: train
+- building: building_5012
+  weather: fairbanks_3
+  tier: default
+- building: building_5013
+  weather: denver_1
+  tier: default
+- building: building_5015
+  weather: atlanta_4
+  tier: default
+- building: building_5016
+  weather: phoenix_2
+  tier: default
+- building: building_5018
+  weather: singapore_2
+  tier: default
+- building: building_5019
+  weather: minneapolis_3
+  tier: default
+- building: building_5020
+  weather: fairbanks_6
+  tier: default
+- building: building_5022
+  weather: denver_4
+  tier: default
+- building: building_5023
+  weather: atlanta_7
+  tier: default
+- building: building_5025
+  weather: phoenix_7
+  tier: default
+- building: building_5026
+  weather: singapore_5
+  tier: default
+- building: building_5027
+  weather: minneapolis_4
+  tier: default
+- building: building_5029
+  weather: fairbanks_3
+  tier: default
+- building: building_5031
+  weather: denver_1
+  tier: default
+- building: building_5032
+  weather: atlanta_4
+  tier: xl
+- building: building_5033
+  weather: phoenix_2
+  tier: xl
+- building: building_5034
+  weather: singapore_2
+  tier: xl
+- building: building_5035
+  weather: minneapolis_5
+  tier: xl

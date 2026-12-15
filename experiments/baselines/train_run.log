@@ -1,0 +1,17 @@
+120 run(s) (0 already in experiments\baselines\train_baselines_8640.csv), 30 scenario(s) x 4 policy(ies), 8640 steps, 16 worker(s)
+[1/120    1825s] bang_bang      building_train_5/phoenix_1     score 0.1718 (comfort 0.0979 energy 0.0394 carbon 0.0345) 1820s
+[2/120    1833s] pid            building_train_5/denver_3      score 0.0905 (comfort 0.0612 energy 0.0145 carbon 0.0148) 1828s
+[3/120    1836s] pid_water      building_train_5/phoenix_1     score 0.0330 (comfort 0.0308 energy 0.0010 carbon 0.0012) 1831s
+[4/120    1838s] fixed_setpoint building_train_5/phoenix_1     score 0.0359 (comfort 0.0329 energy 0.0013 carbon 0.0017) 1833s
+[5/120    1838s] pid_water      building_train_5/fairbanks_5   score 0.0169 (comfort 0.0149 energy 0.0016 carbon 0.0004) 1833s
+[6/120    1842s] pid            building_train_5/atlanta_6     score 0.0413 (comfort 0.0266 energy 0.0102 carbon 0.0044) 1837s
+[7/120    1853s] bang_bang      building_train_5/atlanta_6     score 0.2985 (comfort 0.1660 energy 0.0784 carbon 0.0541) 1848s
+[8/120    1855s] pid_water      building_train_5/denver_3      score 0.0429 (comfort 0.0385 energy 0.0017 carbon 0.0026) 1850s
+[9/120    1855s] fixed_setpoint building_train_5/atlanta_6     score 0.0205 (comfort 0.0136 energy 0.0056 carbon 0.0013) 1850s
+[10/120    1858s] bang_bang      building_train_5/fairbanks_5   score 0.2156 (comfort 0.1177 energy 0.0552 carbon 0.0428) 1853s
+[11/120    1859s] fixed_setpoint building_train_5/fairbanks_5   score 0.0167 (comfort 0.0145 energy 0.0018 carbon 0.0005) 1854s
+[12/120    1863s] pid            building_train_5/fairbanks_5   score 0.0170 (comfort 0.0149 energy 0.0017 carbon 0.0004) 1858s
+[13/120    1866s] pid            building_train_5/phoenix_1     score 0.0536 (comfort 0.0412 energy 0.0063 carbon 0.0061) 1861s
+[14/120    1867s] bang_bang      building_train_5/denver_3      score 0.2319 (comfort 0.1274 energy 0.0540 carbon 0.0505) 1862s
+[15/120    1871s] fixed_setpoint building_train_5/denver_3      score 0.0973 (comfort 0.0531 energy 0.0218 carbon 0.0224) 1866s
+[16/120    1892s] pid_water      building_train_5/atlanta_6     score 0.0304 (comfort 0.0200 energy 0.0079 carbon 0.0025) 1887s

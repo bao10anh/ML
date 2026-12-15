@@ -1,0 +1,25 @@
+name: building_2008
+seed: 2008
+floor_plan:
+  width: 336
+  height: 257
+  num_floors: 3
+  min_room_size: 33
+  max_room_size: 44
+  building_shape: composite
+  shape_ratio: 0.37150987245002226
+  composite_coverage: 0.7295113703395468
+  composite_style: architectural
+ahu:
+  num_ahus: 5
+simulation:
+  start_timestamp: 2023-07-10 06:00
+  num_days_in_episode: 30
+  occupants_per_zone: 1
+materials:
+  exterior_cv_conductivity: 0.3027
+  exterior_cv_density: 1632.5341
+  interior_mass_cv_density: 24.1142
+  interior_wall_cv_conductivity: 0.5303
+  interior_wall_cv_density: 643.9234
+  exterior_cv_heat_capacity: 956.8011

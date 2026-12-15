@@ -1,0 +1,25 @@
+name: building_1014
+seed: 1014
+floor_plan:
+  width: 383
+  height: 188
+  num_floors: 2
+  min_room_size: 38
+  max_room_size: 49
+  building_shape: composite
+  shape_ratio: 0.3306686095262761
+  composite_coverage: 0.7851950928174728
+  composite_style: architectural
+ahu:
+  num_ahus: 7
+simulation:
+  start_timestamp: 2023-07-10 06:00
+  num_days_in_episode: 30
+  occupants_per_zone: 1
+materials:
+  exterior_cv_conductivity: 0.3318
+  exterior_cv_density: 1047.8355
+  interior_mass_cv_density: 33.8235
+  interior_wall_cv_conductivity: 0.575
+  interior_wall_cv_density: 469.7462
+  exterior_cv_heat_capacity: 931.0256

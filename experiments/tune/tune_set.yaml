@@ -1,0 +1,268 @@
+# TUNE SET -- what experiments/tune.py optimises on. Disjoint from validation.
+# Built by experiments/make_validation_set.py: new buildings with a
+# training-sized footprint; weather strips: train.
+seeds:
+- 2000
+- 2001
+- 2002
+- 2003
+- 2004
+- 2005
+- 2006
+- 2007
+- 2008
+- 2009
+- 2010
+- 2011
+- 2013
+- 2015
+- 2016
+- 2017
+- 2019
+- 2021
+- 2022
+- 2023
+footprint:
+  width:
+  - 318
+  - 430
+  height:
+  - 188
+  - 301
+strips:
+  fairbanks:
+  - fairbanks_1
+  - fairbanks_2
+  - fairbanks_4
+  - fairbanks_5
+  - fairbanks_7
+  - fairbanks_8
+  denver:
+  - denver_2
+  - denver_3
+  - denver_5
+  - denver_6
+  - denver_7
+  - denver_8
+  atlanta:
+  - atlanta_1
+  - atlanta_2
+  - atlanta_3
+  - atlanta_5
+  - atlanta_6
+  - atlanta_8
+  phoenix:
+  - phoenix_1
+  - phoenix_3
+  - phoenix_4
+  - phoenix_5
+  - phoenix_6
+  - phoenix_8
+  singapore:
+  - singapore_1
+  - singapore_3
+  - singapore_4
+  - singapore_6
+  - singapore_7
+  - singapore_8
+scenarios:
+- building: building_2000
+  weather: fairbanks_1
+- building: building_2000
+  weather: denver_2
+- building: building_2000
+  weather: atlanta_1
+- building: building_2000
+  weather: phoenix_1
+- building: building_2000
+  weather: singapore_1
+- building: building_2001
+  weather: fairbanks_2
+- building: building_2001
+  weather: denver_3
+- building: building_2001
+  weather: atlanta_2
+- building: building_2001
+  weather: phoenix_3
+- building: building_2001
+  weather: singapore_3
+- building: building_2002
+  weather: fairbanks_4
+- building: building_2002
+  weather: denver_5
+- building: building_2002
+  weather: atlanta_3
+- building: building_2002
+  weather: phoenix_4
+- building: building_2002
+  weather: singapore_4
+- building: building_2003
+  weather: fairbanks_5
+- building: building_2003
+  weather: denver_6
+- building: building_2003
+  weather: atlanta_5
+- building: building_2003
+  weather: phoenix_5
+- building: building_2003
+  weather: singapore_6
+- building: building_2004
+  weather: fairbanks_7
+- building: building_2004
+  weather: denver_7
+- building: building_2004
+  weather: atlanta_6
+- building: building_2004
+  weather: phoenix_6
+- building: building_2004
+  weather: singapore_7
+- building: building_2005
+  weather: fairbanks_8
+- building: building_2005
+  weather: denver_8
+- building: building_2005
+  weather: atlanta_8
+- building: building_2005
+  weather: phoenix_8
+- building: building_2005
+  weather: singapore_8
+- building: building_2006
+  weather: fairbanks_1
+- building: building_2006
+  weather: denver_2
+- building: building_2006
+  weather: atlanta_1
+- building: building_2006
+  weather: phoenix_1
+- building: building_2006
+  weather: singapore_1
+- building: building_2007
+  weather: fairbanks_2
+- building: building_2007
+  weather: denver_3
+- building: building_2007
+  weather: atlanta_2
+- building: building_2007
+  weather: phoenix_3
+- building: building_2007
+  weather: singapore_3
+- building: building_2008
+  weather: fairbanks_4
+- building: building_2008
+  weather: denver_5
+- building: building_2008
+  weather: atlanta_3
+- building: building_2008
+  weather: phoenix_4
+- building: building_2008
+  weather: singapore_4
+- building: building_2009
+  weather: fairbanks_5
+- building: building_2009
+  weather: denver_6
+- building: building_2009
+  weather: atlanta_5
+- building: building_2009
+  weather: phoenix_5
+- building: building_2009
+  weather: singapore_6
+- building: building_2010
+  weather: fairbanks_7
+- building: building_2010
+  weather: denver_7
+- building: building_2010
+  weather: atlanta_6
+- building: building_2010
+  weather: phoenix_6
+- building: building_2010
+  weather: singapore_7
+- building: building_2011
+  weather: fairbanks_8
+- building: building_2011
+  weather: denver_8
+- building: building_2011
+  weather: atlanta_8
+- building: building_2011
+  weather: phoenix_8
+- building: building_2011
+  weather: singapore_8
+- building: building_2013
+  weather: fairbanks_1
+- building: building_2013
+  weather: denver_2
+- building: building_2013
+  weather: atlanta_1
+- building: building_2013
+  weather: phoenix_1
+- building: building_2013
+  weather: singapore_1
+- building: building_2015
+  weather: fairbanks_2
+- building: building_2015
+  weather: denver_3
+- building: building_2015
+  weather: atlanta_2
+- building: building_2015
+  weather: phoenix_3
+- building: building_2015
+  weather: singapore_3
+- building: building_2016
+  weather: fairbanks_4
+- building: building_2016
+  weather: denver_5
+- building: building_2016
+  weather: atlanta_3
+- building: building_2016
+  weather: phoenix_4
+- building: building_2016
+  weather: singapore_4
+- building: building_2017
+  weather: fairbanks_5
+- building: building_2017
+  weather: denver_6
+- building: building_2017
+  weather: atlanta_5
+- building: building_2017
+  weather: phoenix_5
+- building: building_2017
+  weather: singapore_6
+- building: building_2019
+  weather: fairbanks_7
+- building: building_2019
+  weather: denver_7
+- building: building_2019
+  weather: atlanta_6
+- building: building_2019
+  weather: phoenix_6
+- building: building_2019
+  weather: singapore_7
+- building: building_2021
+  weather: fairbanks_8
+- building: building_2021
+  weather: denver_8
+- building: building_2021
+  weather: atlanta_8
+- building: building_2021
+  weather: phoenix_8
+- building: building_2021
+  weather: singapore_8
+- building: building_2022
+  weather: fairbanks_1
+- building: building_2022
+  weather: denver_2
+- building: building_2022
+  weather: atlanta_1
+- building: building_2022
+  weather: phoenix_1
+- building: building_2022
+  weather: singapore_1
+- building: building_2023
+  weather: fairbanks_2
+- building: building_2023
+  weather: denver_3
+- building: building_2023
+  weather: atlanta_2
+- building: building_2023
+  weather: phoenix_3
+- building: building_2023
+  weather: singapore_3

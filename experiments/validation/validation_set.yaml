@@ -1,0 +1,161 @@
+# HELD-OUT VALIDATION SET -- NEVER TUNE ON THIS.
+# Built by experiments/make_validation_set.py. Buildings are new
+# (seeds >= 1000, training-sized footprint); weather strips are the
+# ones training_set.yaml does not use.
+seeds:
+- 1000
+- 1001
+- 1003
+- 1004
+- 1005
+- 1006
+- 1007
+- 1009
+- 1011
+- 1012
+- 1014
+- 1017
+footprint:
+  width:
+  - 318
+  - 430
+  height:
+  - 188
+  - 301
+held_out_strips:
+  fairbanks:
+  - fairbanks_3
+  - fairbanks_6
+  denver:
+  - denver_1
+  - denver_4
+  atlanta:
+  - atlanta_4
+  - atlanta_7
+  phoenix:
+  - phoenix_2
+  - phoenix_7
+  singapore:
+  - singapore_2
+  - singapore_5
+scenarios:
+- building: building_1000
+  weather: fairbanks_3
+- building: building_1000
+  weather: denver_1
+- building: building_1000
+  weather: atlanta_4
+- building: building_1000
+  weather: phoenix_2
+- building: building_1000
+  weather: singapore_2
+- building: building_1001
+  weather: fairbanks_6
+- building: building_1001
+  weather: denver_4
+- building: building_1001
+  weather: atlanta_7
+- building: building_1001
+  weather: phoenix_7
+- building: building_1001
+  weather: singapore_5
+- building: building_1003
+  weather: fairbanks_3
+- building: building_1003
+  weather: denver_1
+- building: building_1003
+  weather: atlanta_4
+- building: building_1003
+  weather: phoenix_2
+- building: building_1003
+  weather: singapore_2
+- building: building_1004
+  weather: fairbanks_6
+- building: building_1004
+  weather: denver_4
+- building: building_1004
+  weather: atlanta_7
+- building: building_1004
+  weather: phoenix_7
+- building: building_1004
+  weather: singapore_5
+- building: building_1005
+  weather: fairbanks_3
+- building: building_1005
+  weather: denver_1
+- building: building_1005
+  weather: atlanta_4
+- building: building_1005
+  weather: phoenix_2
+- building: building_1005
+  weather: singapore_2
+- building: building_1006
+  weather: fairbanks_6
+- building: building_1006
+  weather: denver_4
+- building: building_1006
+  weather: atlanta_7
+- building: building_1006
+  weather: phoenix_7
+- building: building_1006
+  weather: singapore_5
+- building: building_1007
+  weather: fairbanks_3
+- building: building_1007
+  weather: denver_1
+- building: building_1007
+  weather: atlanta_4
+- building: building_1007
+  weather: phoenix_2
+- building: building_1007
+  weather: singapore_2
+- building: building_1009
+  weather: fairbanks_6
+- building: building_1009
+  weather: denver_4
+- building: building_1009
+  weather: atlanta_7
+- building: building_1009
+  weather: phoenix_7
+- building: building_1009
+  weather: singapore_5
+- building: building_1011
+  weather: fairbanks_3
+- building: building_1011
+  weather: denver_1
+- building: building_1011
+  weather: atlanta_4
+- building: building_1011
+  weather: phoenix_2
+- building: building_1011
+  weather: singapore_2
+- building: building_1012
+  weather: fairbanks_6
+- building: building_1012
+  weather: denver_4
+- building: building_1012
+  weather: atlanta_7
+- building: building_1012
+  weather: phoenix_7
+- building: building_1012
+  weather: singapore_5
+- building: building_1014
+  weather: fairbanks_3
+- building: building_1014
+  weather: denver_1
+- building: building_1014
+  weather: atlanta_4
+- building: building_1014
+  weather: phoenix_2
+- building: building_1014
+  weather: singapore_2
+- building: building_1017
+  weather: fairbanks_6
+- building: building_1017
+  weather: denver_4
+- building: building_1017
+  weather: atlanta_7
+- building: building_1017
+  weather: phoenix_7
+- building: building_1017
+  weather: singapore_5

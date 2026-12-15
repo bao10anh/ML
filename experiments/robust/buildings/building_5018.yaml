@@ -1,0 +1,25 @@
+name: building_5018
+seed: 5018
+floor_plan:
+  width: 462
+  height: 479
+  num_floors: 2
+  min_room_size: 39
+  max_room_size: 54
+  building_shape: composite
+  shape_ratio: 0.2850513916226004
+  composite_coverage: 0.7877640556795245
+  composite_style: architectural
+ahu:
+  num_ahus: 4
+simulation:
+  start_timestamp: 2023-07-10 06:00
+  num_days_in_episode: 30
+  occupants_per_zone: 1
+materials:
+  exterior_cv_conductivity: 0.1539
+  exterior_cv_density: 530.4418
+  interior_mass_cv_density: 23.8024
+  interior_wall_cv_conductivity: 0.5736
+  interior_wall_cv_density: 409.4367
+  exterior_cv_heat_capacity: 993.5714

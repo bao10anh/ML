@@ -1,0 +1,25 @@
+name: building_5022
+seed: 5022
+floor_plan:
+  width: 685
+  height: 355
+  num_floors: 4
+  min_room_size: 41
+  max_room_size: 52
+  building_shape: composite
+  shape_ratio: 0.36039771164787904
+  composite_coverage: 0.6544535185543926
+  composite_style: architectural
+ahu:
+  num_ahus: 7
+simulation:
+  start_timestamp: 2023-07-10 06:00
+  num_days_in_episode: 30
+  occupants_per_zone: 2
+materials:
+  exterior_cv_conductivity: 0.2493
+  exterior_cv_density: 405.8088
+  interior_mass_cv_density: 12.5081
+  interior_wall_cv_conductivity: 0.4942
+  interior_wall_cv_density: 110.3807
+  exterior_cv_heat_capacity: 958.4258

@@ -1,0 +1,9 @@
+version,notebook,public_score,submitted,change
+v2,submission.ipynb (v2),0.01650,2026-12-13,base controller
+v3a,submission_v3a.ipynb,0.01505,2026-12-13,v2 + stable zone loops
+v3b,submission_v3b.ipynb,0.01446,2026-12-13,v2 + cooling aim near the band edge
+v3c,submission_v3c.ipynb,0.01616,2026-12-13,v2 + hot-water supply
+v4,submission_v4.ipynb,0.01303,2026-12-14,v3a + v3b + heating aim + per-zone pre-heat + short-zone guard + days off
+v4c,submission_v4c.ipynb,0.01256,2026-12-14,v4 + v3c
+v5,submission.ipynb (v5),0.01242,2026-12-15,v4c + deeper empty-building setback (heating and cooling)
+v5a,submission_v5a.ipynb,0.01239,2026-12-15,v4c + deeper empty-building setback (heating only)

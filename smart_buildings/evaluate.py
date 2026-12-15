@@ -45,6 +45,10 @@ from smart_buildings.baselines.pid import PIDPolicy
 # imported here.
 from smart_buildings.baselines.pid_plus import PIDWaterResetPolicy
 from smart_buildings.baselines.transfer_policy import TransferPolicy
+from smart_buildings.baselines.transfer_policy_v1 import TransferPolicy as TransferPolicyV1
+from smart_buildings.baselines.transfer_policy_v2 import TransferPolicy as TransferPolicyV2
+from smart_buildings.baselines.transfer_policy_v4 import TransferPolicy as TransferPolicyV4
+from smart_buildings.baselines.transfer_policy_v5 import TransferPolicy as TransferPolicyV5
 
 # Gin registration imports. These are intentionally kept even if not directly
 # referenced below, because gin needs the configurables to be imported before
@@ -90,6 +94,10 @@ from smart_buildings.smart_control.utils.scenario_generator import (
 # There is no learned baseline, and no policy here requires torch.
 POLICY_MAP: dict[str, type[Any]] = {
     "transfer": TransferPolicy,
+    "transfer_v1": TransferPolicyV1,  # frozen v1, for comparisons
+    "transfer_v2": TransferPolicyV2,  # frozen v2, for comparisons
+    "transfer_v4": TransferPolicyV4,  # frozen v4, for comparisons
+    "transfer_v5": TransferPolicyV5,  # frozen v5, for comparisons
     # The baseline set.
     "bang_bang": BangBangPolicy,
     "fixed_setpoint": FixedSetpointPolicy,

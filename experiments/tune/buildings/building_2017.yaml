@@ -1,0 +1,25 @@
+name: building_2017
+seed: 2017
+floor_plan:
+  width: 343
+  height: 244
+  num_floors: 3
+  min_room_size: 55
+  max_room_size: 68
+  building_shape: composite
+  shape_ratio: 0.3996649979151082
+  composite_coverage: 0.6918521668481978
+  composite_style: architectural
+ahu:
+  num_ahus: 3
+simulation:
+  start_timestamp: 2023-07-10 06:00
+  num_days_in_episode: 30
+  occupants_per_zone: 2
+materials:
+  exterior_cv_conductivity: 0.3571
+  exterior_cv_density: 927.8569
+  interior_mass_cv_density: 21.6784
+  interior_wall_cv_conductivity: 0.4557
+  interior_wall_cv_density: 293.4683
+  exterior_cv_heat_capacity: 868.106

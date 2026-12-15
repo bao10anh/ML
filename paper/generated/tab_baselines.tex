@@ -1,0 +1,14 @@
+\begin{tabular}{lrrr}
+\toprule
+Policy & Train: mean $\downarrow$ & Train: worst $\downarrow$ & Validation: mean $\downarrow$ \\
+\midrule
+\textbf{TransferPolicy v5a (final)} & \textbf{nan} & nan & -- \\
+TransferPolicy v1 & 0.01286 & 0.0677 & 0.02004 \\
+\texttt{pid\_water}$^\dagger$ & 0.05421 & 0.2117 & 0.04468 \\
+\texttt{fixed\_setpoint}$^\dagger$ & 0.06522 & 0.1997 & -- \\
+\texttt{pid}$^\dagger$ & 0.06834 & 0.1858 & -- \\
+\texttt{bang\_bang}$^\dagger$ & 0.22868 & 0.3078 & -- \\
+\midrule
+Best baseline per scenario & 0.04725 & 0.1580 & -- \\
+\bottomrule
+\end{tabular}
